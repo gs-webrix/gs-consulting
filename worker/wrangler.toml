@@ -1,0 +1,4 @@
+name = "gs-webrix-agente"
+main = "index.js"
+compatibility_date = "2026-12-01"
+# Il segreto NON va nel file: wrangler secret put ANTHROPIC_API_KEY

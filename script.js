@@ -18,8 +18,8 @@ if (cta) chips.forEach(btn => btn.addEventListener('click', () => {
   btn.setAttribute('aria-pressed', 'true');
   const area = btn.dataset.area;
   const text = area === 'altro'
-    ? 'Ciao Giuseppe, ho visitato il tuo sito e vorrei parlarti di un progetto.'
-    : `Ciao Giuseppe, ho visitato il tuo sito e vorrei semplificare l'area: ${area}.`;
+    ? 'Ciao GS Webrix, ho visitato il vostro sito e vorrei parlarti di un progetto.'
+    : `Ciao GS Webrix, ho visitato il vostro sito e vorrei semplificare l'area: ${area}.`;
   cta.href = 'https://wa.me/393922808753?text=' + encodeURIComponent(text);
   cta.textContent = `Parliamo di ${btn.textContent.toLowerCase()} →`;
 }));
