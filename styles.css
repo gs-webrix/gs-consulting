@@ -567,3 +567,18 @@ a.cs-logo:hover { transform: translateY(-4px); box-shadow: 0 28px 50px -28px rgb
 .clients small { color: var(--muted); }
 .cs-logo.bg-white { background: #fff; }
 .cs-logo.bg-white img { padding: 14px; box-sizing: border-box; }
+/* Loghi clienti: sempre uno accanto all'altro, logo intero */
+.clients-sec .center-head { max-width: 1100px; }
+.clients { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: start; }
+.clients li { flex: none; min-width: 0; }
+.cs-logo { display: block; height: auto; }
+.cs-logo img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; }
+.cs-logo.bg-amedio { background: #0e2319; }
+.cs-logo.bg-amedio img { padding: 6px; box-sizing: border-box; }
+@media (max-width: 560px) {
+  .clients { gap: 10px; }
+  .clients .cs-logo { border-radius: 14px; }
+  .clients .cl-name { font-size: .82rem; margin-top: 6px; }
+  .clients small { font-size: .7rem; }
+  .cs-logo.bg-pawpy img, .cs-logo.bg-white img { padding: 8px; }
+}
