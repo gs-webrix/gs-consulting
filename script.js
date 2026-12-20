@@ -26,7 +26,7 @@ if (cta) chips.forEach(btn => btn.addEventListener('click', () => {
 chips.forEach(b => b.setAttribute('aria-pressed', 'false'));
 
 // Reveal on scroll
-const targets = document.querySelectorAll('.svc-card, .steps-c > div, .feature-strip li, .plan, .section-head, .card, .timeline li, .steps li, .case-tiles div, .picker, .contact-list, .faq, .feature-grid li, .result-box');
+const targets = document.querySelectorAll('.svc-card, .steps-c > div, .feature-strip li, .plan, .section-head, .card, .timeline li, .steps li, .case-tiles div, .picker, .contact-list, .faq, .feature-grid li, .result-box, .reveal');
 if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
