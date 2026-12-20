@@ -51,3 +51,12 @@ document.addEventListener('pointerdown', e => {
   el.appendChild(dot);
   setTimeout(() => dot.remove(), 650);
 });
+
+// Carosello servizi: frecce e tasti
+const row = document.getElementById('svcRow');
+if (row) {
+  const step = () => row.querySelector('.svc-card').getBoundingClientRect().width + 22;
+  document.querySelector('.car-btn.prev')?.addEventListener('click', () => row.scrollBy({ left: -step(), behavior: 'smooth' }));
+  document.querySelector('.car-btn.next')?.addEventListener('click', () => row.scrollBy({ left: step(), behavior: 'smooth' }));
+  row.addEventListener('keydown', e => { if (e.key === 'ArrowRight') row.scrollBy({ left: step(), behavior: 'smooth' }); if (e.key === 'ArrowLeft') row.scrollBy({ left: -step(), behavior: 'smooth' }); });
+}
