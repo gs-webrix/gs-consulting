@@ -9,7 +9,10 @@
   const SVC = [
     { id: 'landing', n: 'Landing page' }, { id: 'sito', n: 'Sito vetrina' }, { id: 'shop', n: 'E-commerce' },
     { id: 'app', n: 'Web app e gestionali' }, { id: 'prenota', n: 'Prenotazioni online' },
-    { id: 'ai', n: 'Chatbot e assistente IA' }, { id: 'bi', n: 'Dashboard e dati' }, { id: 'social', n: 'Social e campagne' }
+    { id: 'ai', n: 'Chatbot e assistente IA' }, { id: 'bi', n: 'Dashboard e dati' }, { id: 'social', n: 'Social e campagne' },
+    { id: 'grafica', n: 'Grafica e stampa' }, { id: 'video', n: 'Video aziendali' }, { id: 'foto', n: 'Fotografia' },
+    { id: 'render', n: 'Rendering 3D' }, { id: 'mail', n: 'Email, lead e automation' }, { id: 'strategia', n: 'Strategia e copywriting' },
+    { id: 'sicurezza', n: 'Sicurezza e hosting' }, { id: 'formazione', n: 'Formazione' }, { id: 'legale', n: 'Consulenza legale' }
   ];
   let svc = SVC[0];
   let busy = false;
@@ -41,8 +44,17 @@
       prenota: ['Prenota da ' + name, 'Calendario, promemoria e disdette.'],
       ai: ["Ciao! Sono l'assistente di " + name, 'Risponde ai clienti in ogni momento.'],
       bi: ['I numeri di ' + name, 'Una vista unica su incassi e clienti.'],
-      social: ['Un mese di contenuti per ' + name, 'Piano editoriale e post pronti.']
-    }[svc.id];
+      social: ['Un mese di contenuti per ' + name, 'Piano editoriale e post pronti.'],
+      grafica: ['La nuova immagine di ' + name, 'Brochure, cataloghi e locandine coordinati.'],
+      video: ['Il video di ' + name, 'Racconto, riprese e montaggio pronti per i social.'],
+      foto: ['Le foto di ' + name, 'Scatti professionali di prodotti, locali e persone.'],
+      render: [name + ' in 3D', 'Il prodotto prima ancora di produrlo.'],
+      mail: ['Nuovi contatti per ' + name, 'Email, lead e messaggi automatici.'],
+      strategia: ['La strategia di ' + name, 'Analisi, obiettivi e testi che convincono.'],
+      sicurezza: [name + ' al sicuro', 'Hosting, protezione e controlli periodici.'],
+      formazione: ['Il team di ' + name + ' in crescita', 'Corsi pratici su comunicazione e strumenti.'],
+      legale: ['Marchio e regole di ' + name, 'Marchi, brevetti e condizioni di vendita.']
+    }[svc.id] || ['Il progetto di ' + name, 'Una proposta su misura.'];
     return {
       nome: name, colori: { primario: '#1d3557', accento: '#e9c46a' },
       hero: { titolo: ex[0], sottotitolo: text.slice(0, 160), cta: 'Contattaci' },
