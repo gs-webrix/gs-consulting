@@ -63,27 +63,35 @@
         <div>
           <p class="eyebrow">GS Webrix · Siti, app e IA</p>
           <h1>Il tuo sito, <em>visto prima</em> di farlo.</h1>
-          <p class="lead">Scegli il servizio, raccontaci la tua attività in due righe: il nostro agente IA ti prepara subito una bozza nello stile GS Webrix, con cosa ci serve da te.</p>
-          <div id="agent" class="agent">
-            <div class="agent-who"><i>AI</i><div><strong>Agente bozze GS Webrix</strong><span>Anteprima gratuita, senza impegno.</span></div></div>
-            <label>Che cosa ti serve?</label>
-            <div class="chips" id="agentChips"></div>
-            <div class="row2">
-              <label>Nome dell'attività<input id="agBiz" placeholder="Es. Pizzeria Da Gino" autocomplete="organization"></label>
-              <label>Settore e città<input id="agSector" placeholder="Es. ristorazione, Roma"></label>
-            </div>
-            <label>Cosa vuoi ottenere?<textarea id="agDesc" placeholder="Es. più prenotazioni il weekend e un menù sempre aggiornato."></textarea></label>
-            <div class="agent-go"><button class="btn btn-gold" id="agGo" type="button">Genera la bozza</button><span class="agent-hint" id="agHint" aria-live="polite"></span></div>
+          <p class="lead">Parlaci del tuo progetto: l'agente IA ti prepara una preview nello stile GS Webrix, e dopo puoi scriverci in un attimo.</p>
+          <div class="agent" id="agent">
+            <div class="agent-who"><i>AI</i><div><strong>Parlami del tuo progetto</strong><span>Scrivi due righe: ti rispondo con una preview.</span></div></div>
+            <div class="chat-log" id="chatLog" aria-live="polite"></div>
+            <div class="chips" id="agentChips" aria-label="Servizio"></div>
+            <form class="chat-form" id="chatForm">
+              <textarea id="chatIn" rows="2" placeholder="Es. Sono una pizzeria a Roma: vorrei più prenotazioni il weekend." required></textarea>
+              <button class="btn btn-gold" type="submit">Invia</button>
+            </form>
           </div>
         </div>
         <div class="stage" id="stage">
-          <p class="stage-tag" id="stageTag"></p>
-          <div class="frame">
-            <div class="frame-bar"><span></span><span></span><span></span><div class="frame-url" id="pvUrl"></div></div>
-            <div class="pv" id="pv" aria-live="polite"></div>
+          <div id="previewBox" hidden>
+            <p class="stage-tag" id="stageTag"></p>
+            <div class="frame">
+              <div class="frame-bar"><span></span><span></span><span></span><div class="frame-url" id="pvUrl"></div></div>
+              <div class="pv" id="pv" aria-live="polite"></div>
+            </div>
+            <div class="stage-load" aria-hidden="true"><div>L'agente sta preparando la preview…</div></div>
+            <div class="need" id="need"></div>
           </div>
-          <div class="stage-load" aria-hidden="true"><div>L'agente sta disegnando la bozza…</div></div>
-          <div class="need" id="need"></div>
+          <div class="contact-box" id="contactBox" hidden>
+            <h3>Contattaci</h3>
+            <p>Ti rispondiamo per il progetto che hai visto in preview.</p>
+            <ul class="contact-list">
+              <li><span>Email</span><a href="mailto:gs.webrix@gmail.com">gs.webrix@gmail.com</a></li>
+              <li><span>WhatsApp</span><a href="https://wa.me/393922808753" target="_blank" rel="noopener">+39 392 280 8753</a></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>

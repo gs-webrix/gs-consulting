@@ -327,3 +327,18 @@ p { margin: 0 0 1em; }
   .ai-grid, .plans, .pillars { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) { .agent .row2 { grid-template-columns: 1fr; } }
+
+.chat-log { display: grid; gap: 10px; margin: 6px 0 14px; max-height: 260px; overflow: auto; }
+.chat-log:empty { display: none; }
+.chat-log p { margin: 0; max-width: 88%; padding: 10px 14px; border-radius: 16px; font-size: .95rem; background: #13294d; color: #e7ebf3; }
+.chat-log p.me { justify-self: end; background: var(--gold-grad); color: var(--navy-3); }
+.chat-form { display: flex; gap: 10px; align-items: flex-end; margin-top: 12px; }
+.chat-form textarea { flex: 1; min-height: 56px; font: inherit; font-size: 16px; color: #f2ede4; background: #06162d; border: 1px solid #2a4876; border-radius: 14px; padding: 12px 14px; resize: vertical; }
+.chat-form button { min-height: 48px; }
+.contact-box { margin-top: 14px; background: #0b1f3e; border: 1px solid #1d3a66; border-radius: 18px; padding: 20px; color: #dfe4ee; }
+.contact-box h3 { color: var(--gold-light); margin-bottom: 6px; }
+.contact-box p { color: #b7c1d3; }
+.contact-box .contact-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+.contact-box .contact-list li { display: flex; flex-direction: column; gap: 2px; }
+.contact-box .contact-list span { font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; color: var(--gold-light); }
+.contact-box .contact-list a { color: #fff; font-weight: 600; word-break: break-word; }
