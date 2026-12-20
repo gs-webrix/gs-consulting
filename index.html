@@ -58,21 +58,28 @@
   </header>
 
   <main>
-    <section class="hero-ai">
-      <div class="wrap ai-grid">
-        <div>
-          <p class="eyebrow">GS Webrix · Siti, app e IA</p>
-          <h1>Il tuo sito, <em>visto prima</em> di farlo.</h1>
-          <p class="lead">Parlaci del tuo progetto: l'agente IA ti prepara una preview nello stile GS Webrix, e dopo puoi scriverci in un attimo.</p>
-          <div class="agent" id="agent">
-            <div class="agent-who"><i>AI</i><div><strong>Parlami del tuo progetto</strong><span>Scrivi due righe: ti rispondo con una preview.</span></div></div>
-            <div class="chat-log" id="chatLog" aria-live="polite"></div>
-            <div class="chips" id="agentChips" aria-label="Servizio"></div>
-            <form class="chat-form" id="chatForm">
-              <textarea id="chatIn" rows="2" placeholder="Es. Sono una pizzeria a Roma: vorrei più prenotazioni il weekend." required></textarea>
-              <button class="btn btn-gold" type="submit">Invia</button>
-            </form>
-          </div>
+    <section class="hero-center band">
+      <div class="wrap hero-c">
+        <p class="eyebrow">GS Webrix · Siti, app e intelligenza artificiale</p>
+        <h1>La tua idea, <em>vista prima</em> di costruirla.</h1>
+        <p class="lead">Un sito, un'app o un assistente IA su misura per la tua attività. Parlaci del progetto: in pochi secondi ti prepariamo una preview.</p>
+        <div class="cta-row cta-center">
+          <a class="btn btn-gold" href="#agent">Parlami del tuo progetto</a>
+          <a class="btn btn-ghost" href="/servizi/">Vedi i servizi</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agent-wrap">
+      <div class="wrap agent-wrap">
+        <div class="agent" id="agent">
+          <div class="agent-who"><i>AI</i><div><strong>Parlami del tuo progetto</strong><span>Scrivi due righe: ti rispondo con una preview.</span></div></div>
+          <div class="chat-log" id="chatLog" aria-live="polite"></div>
+          <div class="chips" id="agentChips" aria-label="Servizio"></div>
+          <form class="chat-form" id="chatForm">
+            <textarea id="chatIn" rows="2" placeholder="Es. Sono una pizzeria a Roma: vorrei più prenotazioni il weekend." required></textarea>
+            <button class="btn btn-gold" type="submit">Invia</button>
+          </form>
         </div>
         <div class="stage" id="stage">
           <div id="previewBox" hidden>
@@ -96,74 +103,45 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap section-head">
-        <div>
-          <p class="eyebrow">Chi siamo</p>
-          <h2>Dalle idee ai siti, dalle app all'intelligenza artificiale.</h2>
-        </div>
-        <div>
-          <p>GS Webrix nasce dall'esperienza di GS Consulting con piccole imprese, studi professionali e condomini. Ti accompagniamo dall'idea alla gestione quotidiana, con un solo interlocutore per tutto il digitale.</p>
-          <a class="text-link" href="/chi-siamo/">Leggi la mia storia →</a>
-        </div>
+    <section class="section section-tint" id="servizi-home">
+      <div class="wrap center-head">
+        <p class="eyebrow">Servizi</p>
+        <h2>Tutto il digitale della tua attività, in un solo posto.</h2>
+        <p class="intro mut">Scegli il servizio: l'agente ti mostra una preview prima di qualsiasi impegno.</p>
+      </div>
+      <div class="wrap svc-grid">
+        <a class="svc-card" href="#agent" data-s="landing"><i class="fa-solid fa-bullseye"></i><h3>Landing page</h3><p>Una pagina che porta contatti e prenotazioni.</p><span>Vedi la preview →</span></a>
+        <a class="svc-card" href="#agent" data-s="sito"><i class="fa-solid fa-window-maximize"></i><h3>Sito vetrina</h3><p>Chi siete, servizi, galleria e contatti.</p><span>Vedi la preview →</span></a>
+        <a class="svc-card" href="#agent" data-s="shop"><i class="fa-solid fa-bag-shopping"></i><h3>E-commerce</h3><p>Catalogo, carrello e pagamenti.</p><span>Vedi la preview →</span></a>
+        <a class="svc-card" href="#agent" data-s="app"><i class="fa-solid fa-mobile-screen"></i><h3>Web app e gestionali</h3><p>Area clienti, documenti e appuntamenti.</p><span>Vedi la preview →</span></a>
+        <a class="svc-card" href="#agent" data-s="prenota"><i class="fa-solid fa-calendar-check"></i><h3>Prenotazioni online</h3><p>Calendario, promemoria e disdette.</p><span>Vedi la preview →</span></a>
+        <a class="svc-card" href="#agent" data-s="ai"><i class="fa-solid fa-robot"></i><h3>Chatbot e assistente IA</h3><p>Risponde ai clienti in ogni momento.</p><span>Vedi la preview →</span></a>
+        <a class="svc-card" href="#agent" data-s="bi"><i class="fa-solid fa-chart-column"></i><h3>Dashboard e dati</h3><p>I numeri della tua attività in una vista unica.</p><span>Vedi la preview →</span></a>
+        <a class="svc-card" href="#agent" data-s="social"><i class="fa-solid fa-hashtag"></i><h3>Social e campagne</h3><p>Piano editoriale, post e pubblicità.</p><span>Vedi la preview →</span></a>
       </div>
     </section>
 
-    <section class="section section-tint">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Servizi</p>
-            <h2>Non partiamo dal software. Partiamo da dove perdi tempo.</h2>
-          </div>
-          <p>Ogni servizio ha una pagina dedicata: scegli quello più vicino alla tua esigenza oppure raccontami il problema e lo traduciamo insieme in priorità concrete.</p>
-        </div>
-        <div class="cards">
-          <a class="card card-link" href="/servizi/soluzioni-strategiche/">
-            <span class="card-num">01</span>
-            <h3>Soluzioni strategiche</h3>
-            <p>Leggiamo insieme obiettivi, processi e persone per capire dove intervenire per primo e costruire un piano d'azione realistico, sostenibile e misurabile.</p>
-            <ul><li>Analisi dei processi</li><li>Roadmap e priorità</li><li>Organizzazione e ruoli</li></ul>
-            <span class="card-more">Scopri il servizio →</span>
-          </a>
-          <a class="card card-link" href="/servizi/digitalizzazione/">
-            <span class="card-num">02</span>
-            <h3>Digitalizzazione</h3>
-            <p>Portiamo online documenti, pratiche e comunicazioni in uno spazio ordinato, accessibile e tracciabile, partendo da come lavorate davvero.</p>
-            <ul><li>Portali e aree clienti</li><li>Documenti e questionari</li><li>Appuntamenti e comunicazioni</li></ul>
-            <span class="card-more">Scopri il servizio →</span>
-          </a>
-          <a class="card card-link" href="/servizi/automazione/">
-            <span class="card-num">03</span>
-            <h3>Automazione</h3>
-            <p>Riduciamo le attività ripetitive mantenendo controllo e tracciabilità nelle attività sensibili.</p>
-            <ul><li>Workflow operativi</li><li>Email e notifiche</li><li>Calendar e scadenze</li></ul>
-            <span class="card-more">Scopri il servizio →</span>
-          </a>
-          <a class="card card-link" href="/servizi/siti-web-e-app/">
-            <span class="card-num">04</span>
-            <h3>Siti web e app</h3>
-            <p>Siti, web app e strumenti su misura, pensati per il modo in cui lavori e per le persone che li useranno ogni giorno.</p>
-            <ul><li>Siti professionali</li><li>Web app e gestionali leggeri</li><li>Integrazioni Google</li></ul>
-            <span class="card-more">Scopri il servizio →</span>
-          </a>
-          <a class="card card-link" href="/servizi/business-intelligence/">
-            <span class="card-num">05</span>
-            <h3>Business Intelligence</h3>
-            <p>Trasformiamo dati sparsi in una vista utile per capire cosa sta succedendo e cosa richiede attenzione, con l'esperienza di un Senior Business Intelligence Analyst.</p>
-            <ul><li>Dashboard gestionali</li><li>KPI e overview</li><li>Report personalizzati</li></ul>
-            <span class="card-more">Scopri il servizio →</span>
-          </a>
-          <a class="card card-link" href="/servizi/formazione/">
-            <span class="card-num">06</span>
-            <h3>Formazione</h3>
-            <p>Progettiamo ed eroghiamo corsi concreti, pensati per rendere le persone autonome e rafforzare le competenze utili al lavoro quotidiano.</p>
-            <ul><li>Analisi dei fabbisogni</li><li>Progettazione ed erogazione corsi</li><li>Training operativo e adozione digitale</li></ul>
-            <span class="card-more">Scopri il servizio →</span>
-          </a>
-        </div>
+    <section class="section">
+      <div class="wrap center-head">
+        <p class="eyebrow">Come funziona</p>
+        <h2>Vedi prima, poi decidi.</h2>
+      </div>
+      <div class="wrap steps-c">
+        <div><strong>1</strong><h3>Scegli il servizio</h3><p>Landing, sito, e-commerce, app o IA.</p></div>
+        <div><strong>2</strong><h3>Raccontaci il progetto</h3><p>Bastano due righe in chat.</p></div>
+        <div><strong>3</strong><h3>Guarda la preview</h3><p>L'agente disegna la bozza nello stile GS Webrix.</p></div>
+        <div><strong>4</strong><h3>La costruiamo insieme</h3><p>Dalla bozza al progetto finito, con assistenza.</p></div>
       </div>
     </section>
+
+    <section class="section section-navy cta-band">
+      <div class="wrap center-head">
+        <p class="eyebrow eyebrow-light">Primo passo</p>
+        <h2>Hai un'idea? Facciamola vedere.</h2>
+        <div class="cta-row cta-center"><a class="btn btn-gold" href="#agent">Parlami del tuo progetto</a><a class="btn btn-ghost-light" href="/prezzi/">Vedi i prezzi</a></div>
+      </div>
+    </section>
+
 
     <section class="section">
       <div class="wrap section-head">
@@ -184,20 +162,6 @@
         <div>
           <p>Ascolto, mappatura, progetto e attivazione: prima capisco il problema, poi disegniamo il nuovo processo e solo allora scegliamo o costruiamo la tecnologia.</p>
           <a class="text-link" href="/metodo/">Come lavoriamo →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-navy cta-band">
-      <div class="wrap cta-band-inner">
-        <div>
-          <p class="eyebrow eyebrow-light">Primo confronto</p>
-          <h2>Hai un processo che oggi ti fa perdere tempo?</h2>
-          <p>Raccontacelo. In 20 minuti capiamo se vale la pena intervenire e quale potrebbe essere il primo passo concreto. Nessun impegno.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-gold" href="https://calendar.app.google/rHbo8bPVoEDZAN8X9" target="_blank" rel="noopener">Prenota 20 minuti →</a>
-          <a class="btn btn-ghost-light" href="/contatti/">Tutti i contatti</a>
         </div>
       </div>
     </section>

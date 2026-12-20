@@ -15,10 +15,11 @@
   let busy = false;
 
   $('agentChips').innerHTML = SVC.map((s) => `<button type="button" data-s="${s.id}" aria-pressed="${s === svc}">${s.n}</button>`).join('');
-  root.addEventListener('click', (e) => {
+  document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-s]'); if (!b) return;
     svc = SVC.find((s) => s.id === b.dataset.s) || svc;
-    root.querySelectorAll('[data-s]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.s === svc.id));
+    document.querySelectorAll('#agentChips [data-s]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.s === svc.id));
+    document.getElementById('chatIn').focus({ preventScroll: true });
   });
 
   function addMsg(text, me) {
